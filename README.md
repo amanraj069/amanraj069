@@ -22,24 +22,30 @@
 -->
 
 ## About Me ([Portfolio](https://aman-raj.me/)):
-I love turning ideas into impactful solutions. I thrive at the intersection of **code, design, and AI**.
+I thrive at the intersection of **code, design, and AI**. 
+
+<!--
 ### What I Do:
   - Engineer scalable, high-performance full-stack applications with the MERN stack.
   - Architect robust, distributed systems and AI-powered apps using RAG pipelines, LangChain & LangGraph.
   - Craft intuitive user experiences and deploy resilient cloud-native solutions.
   - Reach me at: **amanraj3567@gmail.com**.
 
-## Tech Stack
+-->
+## Tech Stack I work with
 
 | **Category**            | **Technologies**                                                                                  |
 | ----------------------- | ------------------------------------------------------------------------------------------------- |
-| **Languages**           | C++, C, Java, JavaScript, TypeScript                                                              |
+| **Languages**           | C++, C, Java, JavaScript, TypeScript, Python                                                      |
 | **Frontend**            | React.js, Next.js, HTML5, CSS3, Tailwind CSS                                                      |
 | **Backend & Databases** | Node.js, Express.js, MongoDB, MySQL, PostgreSQL, Redis, Kafka                                     |
 | **Cloud & DevOps**      | Docker, CI/CD, GitHub Actions, Git, Amazon Web Services (EC2, S3, Lambda)                         |
-| **Core CS**             | Data Structures & Algorithms, Linux Kernel, OOP, OS, CN, System Design, DBMS |
+| **Core CS**             | Data Structures & Algorithms, Linux Kernel, OOP, OS, CN, System Design, DBMS                      |
 | **AI/ML & Automation**  | Generative AI, Agents, Advanced RAG, LangChain, LangGraph, AgenticAI, n8n                         |
 
+Reach me at: **amanraj3567@gmail.com**.
+
+<!--
 ## Featured Projects
 
 | **Project** | **Description** | **Tech Stack** |
@@ -50,7 +56,7 @@ I love turning ideas into impactful solutions. I thrive at the intersection of *
 | **[Milestone](https://milestone-app.aman-raj.me/)** | Comprehensive freelancing ecosystem | React.js, Express.js, MongoDB |
 | **[Vaari](https://github.com/amanraj069/Vaari)** | Agricultural coordination platform that helps Punjab farmers secure machinery dates for wheat sowing after paddy harvest, reducing stubble burning. | TypeScript, Node.js, AWS, OR-Tools |
 
-
+-->
 
 
 
