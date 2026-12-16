@@ -21,7 +21,7 @@
 </p>
 -->
 
-# About Me ([Portfolio](https://aman-raj.me/)):
+## About Me ([Portfolio](https://aman-raj.me/)):
 I thrive at the intersection of **code, design, and AI**. Reach me at: **amanraj3567@gmail.com**.
 
 <!--
