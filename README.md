@@ -21,8 +21,8 @@
 </p>
 -->
 
-## About Me ([Portfolio](https://aman-raj.me/)):
-I thrive at the intersection of **code, design, and AI**. 
+# About Me ([Portfolio](https://aman-raj.me/)):
+I thrive at the intersection of **code, design, and AI**. Reach me at: **amanraj3567@gmail.com**.
 
 <!--
 ### What I Do:
@@ -42,8 +42,6 @@ I thrive at the intersection of **code, design, and AI**.
 | **Cloud & DevOps**      | Docker, CI/CD, GitHub Actions, Git, Amazon Web Services (EC2, S3, Lambda)                         |
 | **Core CS**             | Data Structures & Algorithms, Linux Kernel, OOP, OS, CN, System Design, DBMS                      |
 | **AI/ML & Automation**  | Generative AI, Agents, Advanced RAG, LangChain, LangGraph, AgenticAI, n8n                         |
-
-Reach me at: **amanraj3567@gmail.com**.
 
 <!--
 ## Featured Projects
